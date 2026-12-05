@@ -24,12 +24,12 @@ Generator check valve: swing ANSI/PN10 dan wafer dual plate KITZ, DN50 sampai DN
 
 1. Tutup SketchUp.
 2. Extension Manager > Install Extension -> pilih `dist/chiisa_checkvalve_v0.2.0.rbz`.
-3. Atau salin manual: `chiisa_checkvalve.rbz` dan folder `chiisa_checkvalve/` ke `%APPDATA%\SketchUp\SketchUp 20XX\SketchUp\Plugins\`.
+3. Atau salin manual: `chiisa_checkvalve.rb` dan folder `chiisa_checkvalve/` ke `%APPDATA%\SketchUp\SketchUp 20XX\SketchUp\Plugins\`.
 
 ## Struktur
 
 ```text
-chiisa_checkvalve.rb        # loader extension
+chiisa_checkvalve.rb           # loader extension
 chiisa_checkvalve/          # modul plugin + ikon
 _test/                     # uji headless (tanpa SketchUp)
 dist/                      # riwayat rbz
